@@ -1,0 +1,22 @@
+---
+title: "Data Viz Assignment"
+source: "Workshop Material"
+author: "Noreen Templin"
+institution: "Butler Community College"
+competency: [Data Mining]
+tech-lang: [Excel]
+main-format: [Word, Data, Excel]
+toc: true
+toc-title: "On this page"
+---
+
+## Material Description
+
+Students will apply Excel data analysis and visualization skills to create an interactive Airbnb bookings dashboard. Using provided data, students will develop four charts to analyze booking trends over time, by month, day of the week, and week number. They will combine the visualizations into a professionally formatted dashboard with appropriate slicers for interactivity. Students will also write a short summary explaining the dashboard’s purpose, intended audience, design choices, and key insights discovered through their analysis.
+
+## Module Materials
+
+You can access the material [here](https://github.com/KansasData/Module/tree/main/Butler_Templin_Data_Viz_Assignment)
+
+This Material is under the [CC BY license](https://creativecommons.org/licenses/by/4.0/deed.en)
+
