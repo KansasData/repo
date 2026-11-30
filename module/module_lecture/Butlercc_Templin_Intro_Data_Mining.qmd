@@ -1,0 +1,21 @@
+---
+title: "Introduction to Data Mining"
+source: "Lecture Material"
+author: "Noreen Templin"
+institution: "Butler Community College"
+competency: [Data Mining]
+main-format: [PPT Slides]
+toc: true
+toc-title: "On this page"
+---
+
+## Material Description
+
+This slide deck introduces students to data mining and shows how advances in technology allow organizations to transform large amounts of data into meaningful insights. The slide deck also emphasizes the practical tools used in industry, including SQL for retrieving data and Excel for analyzing and interpreting it.
+
+## Module Materials
+
+You can access the material [here](https://github.com/KansasData/Module/tree/main/Butler_Templin_Intro_Data_Mining)
+
+This Material is under the [CC BY license](https://creativecommons.org/licenses/by/4.0/deed.en)
+
