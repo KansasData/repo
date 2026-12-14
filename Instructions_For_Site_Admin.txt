@@ -113,6 +113,120 @@ see.
   course/               Course content files — not part of current site
 
 --------------------------------------------------------------------------------
+PUBLISHING YOUR CHANGES
+--------------------------------------------------------------------------------
+Pushing to the main branch on GitHub publishes the site. There is no separate
+publish step and no review step, so check your page locally before you push.
+
+How it works: Quarto builds the page, GitHub Actions deploys it, and GitHub
+Pages hosts it. When you render a .qmd file, Quarto writes the finished HTML
+to docs/. When you push, GitHub automatically copies docs/ to the live site.
+GitHub does not render anything: if you push a .qmd file without rendering it,
+the live page does not change.
+
+  1. Render the file(s) you changed and check the result.
+
+  2. Commit the .qmd file together with the files that changed in docs/.
+     Rendering one page can also update shared files there, such as
+     curriculum.html, search.json, and sitemap.xml. Include those too.
+       git status
+       git add path/to/file.qmd docs
+       git commit -m "describe your change"
+
+  3. Push:
+       git push
+
+  4. Check that it was published. On GitHub, open the Actions tab:
+       https://github.com/KansasData/repo/actions
+     Your push appears as "pages build and deployment". A green check means
+     it is published, usually in under a minute.
+
+  5. Check the live site: https://datarepository.ku.edu
+     If you still see the old version, do a hard refresh (Ctrl+Shift+R, or
+     Cmd+Shift+R on Mac). Pages can be cached for up to 10 minutes.
+
+There is no workflow file in the repo, because GitHub provides this one. It is
+controlled on GitHub under Settings > Pages, which only repo admins can see.
+The CNAME file holds the site's web address; do not delete it.
+
+--------------------------------------------------------------------------------
+REMOVING A MODULE PAGE
+--------------------------------------------------------------------------------
+Deleting the .qmd file is not enough. The rendered page stays in docs/, and
+everything in docs/ is published. Other pages and the site search also still
+point to it.
+
+If the page was added in the most recent commit and that commit contains
+nothing you want to keep, skip these steps and use "Undoing the most recent
+commit" below. It cleans up everything at once.
+
+Otherwise, using module/module_workshop/example.qmd as the example:
+
+  1. Delete the source file and its rendered page:
+       module/module_workshop/example.qmd
+       docs/module/module_workshop/example.html
+     If the page has its own files, such as images or PDFs, delete those too,
+     in both places. First check that no other page uses them.
+
+  2. Render these files, one at a time, to remove the page from the lists:
+       curriculum.qmd
+       module.qmd
+       module/module_workshop.qmd   (or module_lecture.qmd or
+                                    module_tutorial.qmd, matching the folder
+                                    the page was in)
+     The last two are old listing pages. They are not in the navigation bar,
+     but they are still published.
+
+  3. Rendering does not remove the page from the site search or the sitemap.
+     Edit these two files by hand. (This is an exception to the rule about
+     never editing files in docs/.) In each, search for "example.html":
+
+       docs/search.json    Delete every entry for the page. There is usually
+                           one for each section of the page. An entry runs
+                           from { to }. Keep one comma between the remaining
+                           entries and no comma after the last one. A mistake
+                           here breaks the site search.
+       docs/sitemap.xml    Delete the page's entry, from <url> to </url>.
+
+  4. Search the whole repo for "example.html" and "example.qmd" to check that
+     nothing still points to the page.
+
+  5. Commit all the changes, including the deleted files, and push. The page
+     stays on the live site until you push.
+
+--------------------------------------------------------------------------------
+UNDOING THE MOST RECENT COMMIT
+--------------------------------------------------------------------------------
+This returns the site to the way it was before the most recent commit. It is
+safe to use after you have pushed: git adds a new commit that reverses the
+last one, so nothing is lost from the history.
+
+  1. Make sure you have the latest version and no uncommitted changes:
+       git pull
+       git status
+
+  2. Check that the most recent commit is the one you want to undo, and see
+     which files it changed. All of its changes will be undone:
+       git log -1 --stat
+
+  3. Undo it, then publish the result:
+       git revert --no-edit HEAD
+       git push
+
+  4. After a minute or so, check the live site. If you still see the old
+     version, do a hard refresh (Ctrl+Shift+R, or Cmd+Shift+R on Mac).
+
+To bring the undone changes back, run the same steps again. That reverses the
+revert, as long as it is still the most recent commit.
+
+Use this only for the most recent commit. Reverting an older one usually
+causes merge conflicts, because most commits change the same shared files in
+docs/ (search.json, sitemap.xml, and the listing pages).
+
+Do not use "git reset" with a force push to undo something you have already
+pushed. It rewrites the shared history and can erase other people's work.
+
+--------------------------------------------------------------------------------
 KEY CONFIGURATION AND SUPPORT FILES
 --------------------------------------------------------------------------------
   _quarto.yml           Site-wide settings: navigation, theme, layout
