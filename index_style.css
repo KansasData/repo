@@ -10,10 +10,20 @@ body {
 /* Main Container (Hero Section) */
 .main-container {
     text-align: center;
-    padding: 5rem 1rem; /* py-20 sm:py-28 px-4 */
+    padding: 1.375rem 1rem 5rem 1rem; /* top is smaller to make room for the site title */
     background: linear-gradient(45deg, #f0f5ff, #ffffff);
     width: 100%;
     margin: 0 auto;
+}
+
+/* Site title at the top of the home page */
+.main-container .site-title {
+    font-size: 3.25rem;
+    font-weight: 800;
+    color: #0051ba; /* KU Blue */
+    line-height: 1.1;
+    margin: 0;
+    border: none;
 }
 
 .main-container h2 {
@@ -209,6 +219,10 @@ body {
 
 /* Responsive adjustments */
 @media (max-width: 768px) {
+    .main-container .site-title {
+        font-size: 2.125rem;
+    }
+
     .main-container h2 {
         font-size: 1.875rem;
     }

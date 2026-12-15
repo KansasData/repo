@@ -8,6 +8,7 @@ format:
 
 ```{=html}
       <div class="main-container">
+            <div class="site-title" role="heading" aria-level="1">KDSC Repository</div>
             <h2>A Hub for Collaborative <br> Data Science Education</h2>
             <p>Explore open-source projects, modular curriculum, and <a href="https://nsfepscor.ku.edu/track-1-arise" target="_blank">ARISE</a> data. <br>
                 Designed to be adapted for classroom or research. <br>
