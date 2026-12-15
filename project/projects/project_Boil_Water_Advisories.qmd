@@ -84,7 +84,7 @@ datatype: "Tabular Data"
 ## <i class="bi bi-question-circle-fill icon"></i> The Challenge
 
 ::: conetent-text
-This project involves scraping data from the KDHE website related to boil order warnings and advisories. Additionally, the project will track patterns in contaminant levels across communities to better understand variables that prompt KDHE notices.
+This project involves scraping data from the KDHE website related to boil order warnings and advisories. Additionally, the project will track patterns in contaminant levels across communities to better understand variables that prompt KDHE notices. An adapted version of this project for introductory data science courses is also available: [Boil Water Advisories - Adapted for Introduction to Data Science Course](project_Boil_Water_Advisories_Intro_Course.html).
 :::
 
 :::: content-section

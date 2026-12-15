@@ -1,0 +1,87 @@
+---
+class-title: "Boil Water Advisories - Adapted for Introduction to Data Science Course"
+class-subtitle: "Exploring and visualizing Kansas boil water advisory data with Python."
+toc: false
+---
+
+```{=html}
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.5/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="../../project_classplan_style.css">
+
+<div class="container">
+    <!-- Header Section -->
+    <header class="class-plan-header">
+        <p class="tagline">Class Plan</p>
+        <h2>{{< meta class-title >}}</h2>
+        <p class="subtitle">{{< meta class-subtitle >}}</p>
+    </header>
+
+    <!-- Curriculum Modules Section -->
+    <div class="modules-section">
+        <h3 class="section-heading">Curriculum Modules</h3>
+        <div class="modules-grid">
+
+            <!-- Module 1 -->
+            <div class="card">
+                <a href="../../module/module_workshop/ku_Harsay_data_management_Python.html" class="module-card-title">
+                    Data Management in Python
+                </a>
+                <ul class="details-list">
+                    <li>
+                        <i class="bi bi-person-fill icon"></i>
+                        <div><strong>Author:</strong> Edina Harsay</div>
+                    </li>
+                    <li>
+                        <i class="bi bi-pc-display icon"></i>
+                        <div><strong>Tool:</strong> Python</div>
+                    </li>
+                    <li>
+                        <i class="bi bi-person-workspace icon"></i>
+                        <div><strong>Audience:</strong> Undergraduate (Introductory)</div>
+                    </li>
+                </ul>
+                <p class="module-description">Introduces Python for data analysis, covering local environment setup and Google Colab. Uses the Polars library to work with CDC BRFSS survey data.</p>
+            </div>
+
+            <!-- Module 2 -->
+            <div class="card">
+                <a href="../../module/module_tutorial/donnelly_Adongo_Python_OOP_Intro.html" class="module-card-title">
+                    Python Programming Principles
+                </a>
+                <ul class="details-list">
+                    <li>
+                        <i class="bi bi-person-fill icon"></i>
+                        <div><strong>Author:</strong> Nicholas Adongo</div>
+                    </li>
+                    <li>
+                        <i class="bi bi-pc-display icon"></i>
+                        <div><strong>Tool:</strong> Python</div>
+                    </li>
+                    <li>
+                        <i class="bi bi-person-workspace icon"></i>
+                        <div><strong>Audience:</strong> Undergraduate (Introductory)</div>
+                    </li>
+                </ul>
+                <p class="module-description">Covers the basics of object-oriented programming in Python, such as classes, objects, and attributes, with practical exercises that extend the Table class from the datascience package.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Related Resources -->
+    <div class="card">
+        <h3 class="card-title">Related Resources</h3>
+        <div class="resource-buttons-horizontal">
+            <a href="../projects/project_Boil_Water_Advisories_Intro_Course.html" class="btn btn-project">
+                <i class="bi bi-info-circle-fill icon"></i> View Project Page
+            </a>
+            <a href="../datasets/data_Boil_Water_Advisories_Intro_Course.html" class="btn btn-dataset">
+               <i class="bi bi-clipboard-data-fill icon"></i> Explore the Dataset
+            </a>
+        </div>
+    </div>
+
+</div>
+```
