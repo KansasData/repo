@@ -18,12 +18,12 @@ toc: false
             </a>
             
             <!-- Update the reference link to the project description -->
-            <a href="../projects/project_Urban_Food_prod.html" class="btn btn-project">
+            <a href="../projects/project_Urban_Food_Prod.html" class="btn btn-project">
                 <i class="bi bi-info-circle-fill icon"></i> View Project Page
             </a>
             
             <!-- Update the reference link to the class project -->
-            <a href="../classplan/class_UrbanFood.html" class="btn btn-classplan">
+            <a href="../classplan/class_Urban_Food_Prod.html" class="btn btn-classplan">
                 <i class="bi bi-book-half icon"></i> View the Class Plan
             </a> 
             

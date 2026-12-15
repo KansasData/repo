@@ -228,6 +228,40 @@ Do not use "git reset" with a force push to undo something you have already
 pushed. It rewrites the shared history and can erase other people's work.
 
 --------------------------------------------------------------------------------
+USING CLAUDE SKILLS
+--------------------------------------------------------------------------------
+A skill is a set of instructions that Claude follows for one task. This repo
+has two, stored in .claude/skills/. You can use them wherever Claude Code works
+with this repo: the VS Code extension, the terminal, or the Code section of the
+Claude desktop app (Mac and Windows).
+
+  /new-project     Creates the pages for a new Community Data Lab project: the
+                   project page, and optionally its dataset page and class
+                   plan, all named and linked correctly. Also adds a dataset
+                   page or class plan to an existing project.
+  /remove-module   Removes a module page completely, including its listings,
+                   search entries, and sitemap entry.
+
+To use one, type the slash command in the Claude chat box, followed by whatever
+you already know, then press Enter. For example:
+
+  /new-project The proposal is project/projects/PD_Example_Project.pdf.
+    Title "Example Project", partner Example Agency (https://example.org),
+    year 2026. The data is available on request.
+
+  /remove-module module/module_workshop/example.qmd
+
+Then carry on as an ordinary chat. Claude asks about anything it needs, and
+stops for your approval before it creates or deletes files, and again before it
+renders. Details you give are used as given. For anything you leave out, Claude
+suggests a value for you to edit: for example, the data category, data type,
+and keywords for a project. Claude does not commit or push unless you ask;
+when it is done, it gives you the commands.
+
+If a skill does not appear when you type /, start a new chat with Claude. If
+.claude/skills/ is missing, run git pull.
+
+--------------------------------------------------------------------------------
 KEY CONFIGURATION AND SUPPORT FILES
 --------------------------------------------------------------------------------
   _quarto.yml           Site-wide settings: navigation, theme, layout

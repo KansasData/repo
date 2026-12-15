@@ -64,13 +64,13 @@ datatype: "Tabular Data"
             <div class="card">
                 <h3 class="card-title">Project Resources</h3>
                 <div class="resource-buttons">
-                    <a href="../datasets/data_PD_Justice Matters_Youth_Trauma_Douglas_County.html" class="btn btn-primary">
+                    <a href="../datasets/data_Justice Matters_Youth_Trauma_Douglas_County.html" class="btn btn-primary">
                         <i class="bi bi-clipboard-data-fill icon"></i> Explore the Dataset
                     </a>
-                    <a href="../classplan/class_PD_Justice Matters_Youth_Trauma_Douglas_County.html" class="btn btn-secondary">
+                    <a href="../classplan/class_Justice Matters_Youth_Trauma_Douglas_County.html" class="btn btn-secondary">
                        <i class="bi bi-book-half icon"></i> View the Class Plan
                     </a>
-                    <a href="PD_PD_Justice Matters_Youth_Trauma_Douglas_County.pdf" class="btn btn-tertiary">
+                    <a href="PD_Justice Matters_Youth_Trauma_Douglas_County.pdf" class="btn btn-tertiary">
                         <i class="bi bi-file-earmark-pdf-fill icon"></i> Original Proposal (PDF)
                     </a>
                 </div>
