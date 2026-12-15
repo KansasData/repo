@@ -1,6 +1,6 @@
 ---
 title: "Introduction to Google Colab"
-source: "Tutorial"
+source: "Tutorial Material"
 author: "Data 8 Instructors"
 institution: "University of California, Berkeley"
 competency: "Programming Skills"

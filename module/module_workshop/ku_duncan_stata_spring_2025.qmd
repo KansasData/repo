@@ -1,6 +1,6 @@
 ---
 title: "Stata Workshop 1:Data Wrangling"
-subtitle: "Workshop Material"
+source: "Workshop Material"
 author: "William Duncan"
 institution: "University of Kansas"
 competency: [Programming Skills, Data Wrangling]
