@@ -1,6 +1,6 @@
 ---
 title: "SQL for Data Analysis"
-source: "Workshop Material"
+source: "Assignment Material"
 author: "Kiran Mihir"
 institution: "Johnson County Community College"
 competency: [Data Analysis, Statistical Foundation, Data Visualization, Data Wrangling, Programming Skills]

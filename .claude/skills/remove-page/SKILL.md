@@ -18,7 +18,7 @@ Run `git status --short`. If there are unrelated uncommitted changes, stop and
 ask the user to commit or set them aside first.
 
 **Module**: `module/FOLDER/FILE.qmd`, where FOLDER is `module_workshop`,
-`module_lecture`, or `module_tutorial`. Also find files only this module uses,
+`module_lecture`, `module_tutorial`, or `module_assignment`. Also find files only this module uses,
 such as images, PDFs, or a `FILE_files` folder.
 
 **Project**: one NAME is shared by up to four files, each with its own copy in
@@ -54,7 +54,8 @@ It cleans up everything; skip to step 3.
    root. Use `quarto` if it is on the PATH, otherwise RStudio's copy (paths are
    in `Instructions_For_Site_Admin.txt`).
    **NEVER run `quarto render` without a file name**; it renders the whole site.
-   - Module: `curriculum.qmd`, `module.qmd`, and `module/FOLDER.qmd`
+   - Module: `curriculum.qmd`, `module.qmd`, and `module/FOLDER.qmd` if it
+     exists (`module_assignment` has none)
    - Project page: `project.qmd`
    - Dataset page: `dataset.qmd`
 3. Rendering does not clean the search index or sitemap. For each deleted

@@ -7,6 +7,7 @@ listing:
       - "module_lecture/*.qmd"
       - "module_tutorial/*.qmd"
       - "module_workshop/*.qmd"
+      - "module_assignment/*.qmd"
     type: grid
     table-striped: true
     fields: [title, subtitle, author, description]

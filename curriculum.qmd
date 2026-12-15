@@ -7,6 +7,7 @@ listing:
       - "./module/module_workshop/*.qmd"
       - "./module/module_lecture/*.qmd"
       - "./module/module_tutorial/*.qmd"
+      - "./module/module_assignment/*.qmd"
     template: curriculum_listing.ejs 
 css: curriculum_style.css
 ---
@@ -127,7 +128,7 @@ Our curriculum is organized around six core competencies. Each category contains
 
 ## Explore Our Modules {.main-header}
 
-This page features a comprehensive collection of modules curated by our partners at KDSC. These resources include lecture slides, interactive tutorial content, and hands-on workshop materials, designed to enhance your learning and expertise in data science competency.
+This page features a comprehensive collection of modules curated by our partners at KDSC. These resources include lecture slides, interactive tutorial content, hands-on workshop materials, and assignments, designed to enhance your learning and expertise in data science competency.
 
 ```{=html}
 

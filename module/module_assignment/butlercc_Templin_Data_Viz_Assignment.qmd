@@ -1,6 +1,6 @@
 ---
 title: "Data Viz Assignment"
-source: "Workshop Material"
+source: "Assignment Material"
 author: "Noreen Templin"
 institution: "Butler Community College"
 competency: [Data Mining]

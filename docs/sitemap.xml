@@ -90,7 +90,7 @@
   </url>
   <url>
     <loc>https://datarepository.ku.edu/curriculum.html</loc>
-    <lastmod>2026-02-06T10:29:52.064Z</lastmod>
+    <lastmod>2026-12-15T01:41:16.916Z</lastmod>
   </url>
   <url>
     <loc>https://datarepository.ku.edu/course/Data_V_TBD_KU.html</loc>
@@ -210,7 +210,7 @@
   </url>
   <url>
     <loc>https://datarepository.ku.edu/module.html</loc>
-    <lastmod>2026-02-06T10:29:52.164Z</lastmod>
+    <lastmod>2026-12-15T01:41:16.916Z</lastmod>
   </url>
   <url>
     <loc>https://datarepository.ku.edu/project/datasets/data_KAC.html</loc>
@@ -425,10 +425,6 @@
     <lastmod>2026-05-04T04:03:14.518Z</lastmod>
   </url>
   <url>
-    <loc>https://datarepository.ku.edu/module/module_workshop/johnsoncounty_mihir_sql_Data_Analysis.html</loc>
-    <lastmod>2026-06-15T14:19:42.367Z</lastmod>
-  </url>
-  <url>
     <loc>https://datarepository.ku.edu/module/module_workshop/ku_Howard_Tornado_Forecasting.html</loc>
     <lastmod>2026-06-15T14:58:42.628Z</lastmod>
   </url>
@@ -513,7 +509,11 @@
     <lastmod>2026-11-30T11:24:09.386Z</lastmod>
   </url>
   <url>
-    <loc>https://datarepository.ku.edu/module/module_workshop/butlercc_Templin_Data_Viz_Assignment.html</loc>
-    <lastmod>2026-11-30T11:48:46.152Z</lastmod>
+    <loc>https://datarepository.ku.edu/module/module_assignment/butlercc_Templin_Data_Viz_Assignment.html</loc>
+    <lastmod>2026-12-15T01:41:16.681Z</lastmod>
+  </url>
+  <url>
+    <loc>https://datarepository.ku.edu/module/module_assignment/johnsoncounty_mihir_sql_Data_Analysis.html</loc>
+    <lastmod>2026-12-15T01:41:16.687Z</lastmod>
   </url>
 </urlset>

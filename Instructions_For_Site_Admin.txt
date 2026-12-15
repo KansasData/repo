@@ -84,6 +84,7 @@ above. Add new content by adding files here.
   module/module_workshop/   Workshop materials
   module/module_lecture/    Lecture slides and materials
   module/module_tutorial/   Tutorial content
+  module/module_assignment/ Assignments
 
 --------------------------------------------------------------------------------
 WORK IN PROGRESS — NOT YET LIVE
@@ -177,7 +178,8 @@ Otherwise, using module/module_workshop/example.qmd as the example:
        module.qmd
        module/module_workshop.qmd   (or module_lecture.qmd or
                                     module_tutorial.qmd, matching the folder
-                                    the page was in)
+                                    the page was in; there is none for
+                                    module_assignment)
      The last two are old listing pages. They are not in the navigation bar,
      but they are still published.
 
