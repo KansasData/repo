@@ -4,7 +4,7 @@ project-title: "Kansas Board of Regents"
 year: "2024"
 partner: "Kansas Board of Regents"
 datacategory:
-  - "Social Science"
+  - "Social Sciences / Humanities"
 keyword:
   - "Education"
 datatype: "Tabular Data"

@@ -4,7 +4,7 @@ project-title: "Arts Vibrancy Index"
 year: "2026"
 partner: "Lied Center"
 datacategory:
-  - "Social Science, Humanities"
+  - "Social Sciences / Humanities"
 keyword:
   - "Arts, GIS"
 datatype: "Tabular Data, Geospatial Data"

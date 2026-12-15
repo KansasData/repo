@@ -4,7 +4,7 @@ project-title: "Disaster Response and Analyzing Use of FEMA Funds"
 year: "2024"
 partner: "ARISE"
 datacategory:
-  - "Social Science"
+  - "Social Sciences / Humanities"
 keyword:
   - "FEMA, disasters, assistance"
 datatype: "Tabular Data"

@@ -4,10 +4,10 @@ project-title: "Impact of Public Libraries on Student Learning Outcomes"
 year: "2024"
 partner: "Kansas Department of Education"
 datacategory:
-  - "Social Science"
+  - "Social Sciences / Humanities"
 keyword:
   - "Education"
-datatype: "Longitudinal Data"
+datatype: "Tabular Data"
 ---
 
 ```{=html}

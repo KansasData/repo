@@ -4,7 +4,7 @@ project-title: "Asset Mapping of Community Anchor Institutions in Kansas"
 year: "2025"
 partner: "ARISE"
 datacategory:
-  - "Social Science"
+  - "Social Sciences / Humanities"
 keyword:
   - "anchor institutions, library, church, hospital, newspaper"
 datatype: "Tabular Data"

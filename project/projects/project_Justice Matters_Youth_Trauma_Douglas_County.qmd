@@ -4,7 +4,7 @@ project-title: "Justice Matters - Youth Trauma in Douglas County"
 year: "2025"
 partner: "Justice Matters"
 datacategory:
-  - "Social Science"
+  - "Social Sciences / Humanities"
 keyword:
   - "trauma, youth, Kansas"
 datatype: "Tabular Data"

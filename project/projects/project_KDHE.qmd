@@ -4,7 +4,7 @@ project-title: "Modeling Water Quality Between Upstream Sources and Municipal Dr
 year: "2024"
 partner: "Kansas Department of Health and Environment"
 datacategory:
-  - "Natural Science"
+  - "Physical (Natural) Sciences / Engineering"
 keyword:
   - "Water Quality"
 datatype: "Tabular Data"

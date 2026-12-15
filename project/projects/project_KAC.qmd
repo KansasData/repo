@@ -4,7 +4,7 @@ project-title: "Kansas Action for Children"
 year: "2024"
 partner: "Kansas Action for Children"
 datacategory:
-  - "Social Science"
+  - "Social Sciences / Humanities"
 keyword:
   - "Child Care"
 datatype: "Geospatial Data"

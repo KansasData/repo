@@ -4,7 +4,7 @@ project-title: "Lawrence Planning Commission"
 year: "2025"
 partner: "City of Lawrence"
 datacategory:
-  - "Social Science"
+  - "Social Sciences / Humanities"
 keyword:
   - "housing, health, employment"
 datatype: "Tabular Data"

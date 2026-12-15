@@ -4,7 +4,7 @@ project-title: "Kansas Broadband Access"
 year: "2023"
 partner: "Institute for Policy & Social Research"
 datacategory:
-  - "Social Science"
+  - "Social Sciences / Humanities"
 keyword:
   - "broadband, internet, Kansas"
 datatype: "Tabular Data"

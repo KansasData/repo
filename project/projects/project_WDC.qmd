@@ -4,7 +4,7 @@ project-title: "Investigating the Relationship Between State-level Minimum Wage 
 year: "2024"
 partner: "Withdrawn"
 datacategory:
-  - "Social Science"
+  - "Social Sciences / Humanities"
 keyword:
   - "Wage Preemption"
 datatype: "Tabular Data"

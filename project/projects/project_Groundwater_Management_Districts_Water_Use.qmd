@@ -4,7 +4,7 @@ project-title: "Water Use in Groundwater Management Districts"
 year: "2025"
 partner: "Ground Water Management Districts 1, 3, and 4"
 datacategory:
-  - "Natural Science"
+  - "Physical (Natural) Sciences / Engineering"
 keyword:
   - "ground water, aquifer, water use, water, Kansas"
 datatype: "Tabular Data"

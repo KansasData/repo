@@ -4,7 +4,7 @@ project-title: "Urban Food Production KC"
 year: "2026"
 partner: "ARISE"
 datacategory:
-  - "Social Science, Humanities"
+  - "Social Sciences / Humanities"
 keyword:
   - "Agriculture, ARISE, Sustainability"
 datatype: "Tabular Data"
