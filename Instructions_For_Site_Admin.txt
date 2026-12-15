@@ -147,6 +147,7 @@ the live page does not change.
 
 There is no workflow file in the repo, because GitHub provides this one. It is
 controlled on GitHub under Settings > Pages, which only repo admins can see.
+The setting there is "Deploy from a branch", with branch main and folder /docs.
 The CNAME file holds the site's web address; do not delete it.
 
 --------------------------------------------------------------------------------
