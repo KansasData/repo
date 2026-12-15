@@ -10,7 +10,3 @@ competency/
 
 # Dataset listing page - no nav link (datasets accessed via project pages)
 dataset.qmd
-
-# Course content - not part of the current site
-course.qmd
-course/

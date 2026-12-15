@@ -75,6 +75,9 @@ These are the pages visible in the site's top navigation bar:
   index.qmd             Home page
   project.qmd           Community Data Lab (lists all project pages)
   curriculum.qmd        Curriculum (lists all module pages with filters)
+  curriculum_overview.qmd
+                        Browse Curriculum: links to modules and courses
+                        (opened by the home page's Browse Curriculum button)
   404.qmd               Placeholder for pieces not yet built
 
 --------------------------------------------------------------------------------
@@ -97,7 +100,14 @@ WORK IN PROGRESS — NOT YET LIVE
 These exist in the repo but are not reachable from the site navigation.
 ** Edit this section as new in-progress content is added or goes live. **
 
-  (nothing at the moment)
+  courses/              Course pages, one .qmd file per course. Each will
+                        describe the course and link to its syllabus or
+                        materials. The listing page will be courses.qmd;
+                        until it exists, "Browse Courses" links show the
+                        Coming Soon page.
+  courses/syllabi/      Syllabi hosted on the site. A syllabus appears on the
+                        site only when a course page links to it, but this
+                        repository is public, so anyone can see it on GitHub.
 
 --------------------------------------------------------------------------------
 UNUSED / PRIOR-VERSION FILES — KEPT FOR REFERENCE
@@ -114,8 +124,6 @@ see.
                         in curriculum.qmd
   dataset.qmd           Old dataset listing — datasets now accessed via
                         project pages
-  course.qmd            Course listing page — course content not part of site
-  course/               Course content files — not part of current site
 
 --------------------------------------------------------------------------------
 PUBLISHING YOUR CHANGES
