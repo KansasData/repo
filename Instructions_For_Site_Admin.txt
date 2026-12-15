@@ -38,6 +38,10 @@ Quarto extension (ideally both). Basic use of a shell such as bash or zsh is
 also important. Linux users will already know these tools; for git setup on
 Mac or Windows, see the appendices at the end of this file.
 
+This repository (KansasData/repo) is the only one you need to clone. Module
+materials go in the KansasData/Module repository, but you add them in your
+web browser (see "Adding a module").
+
 RStudio is the main editor for this site. It is very convenient for creating
 Quarto (.qmd) files and rendering them to HTML for the website, and it has
 Quarto built in.
@@ -153,7 +157,17 @@ The CNAME file holds the site's web address; do not delete it.
 --------------------------------------------------------------------------------
 ADDING A MODULE
 --------------------------------------------------------------------------------
-A module is one .qmd file. Its folder and "source" value set its type:
+A module has two parts:
+  - its page: one .qmd file in this repository
+  - its materials (slides, code, data, and so on): a folder in the
+    KansasData/Module repository on GitHub, which is only for storage
+    (https://github.com/KansasData/Module)
+
+Do not clone the Module repository. This repository is the only one you need
+on your computer; add materials to the Module repository in your web browser
+(step 1).
+
+The module page's folder and "source" value set its type:
 
   Folder                     source
   module/module_workshop/    "Workshop Material"
@@ -161,11 +175,25 @@ A module is one .qmd file. Its folder and "source" value set its type:
   module/module_tutorial/    "Tutorial Material"
   module/module_assignment/  "Assignment Material"
 
-  1. Copy a similar module from the same folder. Name the copy after the
-     institution, the author's last name, and a short title, as the existing
-     files are, e.g. ku_Wedel_Guide_to_KS_Data.qmd. No spaces.
+  1. Upload the materials to the Module repository, in a new folder:
+     a. On your computer, make a folder named after the institution, the
+        author's last name, and a short title, e.g. ku_Wedel_Guide_to_KS_Data.
+        No spaces. Put the materials in it.
+     b. Open https://github.com/KansasData/Module and click Add file, then
+        Upload files.
+     c. Drag the folder itself from your file manager into the upload area.
+        Do not use "choose your files": it selects only files, so they would
+        land loose at the top of the repository instead of in the folder.
+     d. Check that the file list shows the folder name, then click Commit
+        changes.
+     Files uploaded in the browser are limited to 25 MB each. The folder's
+     address is https://github.com/KansasData/Module/tree/main/FOLDER_NAME.
 
-  2. Fill in the settings at the top of the file. Spell values exactly as
+  2. Copy a similar module page from the same folder in this repository.
+     Give the copy the same name as the materials folder, e.g.
+     ku_Wedel_Guide_to_KS_Data.qmd.
+
+  3. Fill in the settings at the top of the file. Spell values exactly as
      other modules do: the Curriculum page builds its filter menus from them,
      so a slightly different spelling adds a near-duplicate option.
        source         One of the four values above.
@@ -176,9 +204,8 @@ A module is one .qmd file. Its folder and "source" value set its type:
        tech-lang      e.g. [Python]. Use [none] if there is none.
        main-format    e.g. [Recording, PDF]
 
-  3. Update the "Material Description" and "Module Materials" sections:
-     - Materials are stored in the KansasData/Module repository on GitHub.
-       Link to the module's folder there.
+  4. Update the "Material Description" and "Module Materials" sections:
+     - Link to the materials folder from step 1.
      - License: copy the license line from a module that has the same license.
      - Recording on KU MediaHub: copy the <iframe> block from
        module/module_tutorial/ku_Wedel_Guide_to_KS_Data.qmd. In it, replace
@@ -186,12 +213,12 @@ A module is one .qmd file. Its folder and "source" value set its type:
        is the last part of the MediaHub link, e.g. .../media/t/1_fm196nnj.
        Also replace the title.
 
-  4. Render the new file, then curriculum.qmd to add its card to the
+  5. Render the new file, then curriculum.qmd to add its card to the
      Curriculum page. Optionally also render module.qmd and the old listing
      page for its folder, e.g. module/module_tutorial.qmd (there is none for
      module_assignment).
 
-  5. Check the page and its card on the Curriculum page, then publish (see
+  6. Check the page and its card on the Curriculum page, then publish (see
      "Publishing your changes").
 
 With an AI assistant: there is no skill for modules, because they are simple
