@@ -92,8 +92,7 @@ WORK IN PROGRESS — NOT YET LIVE
 These exist in the repo but are not reachable from the site navigation.
 ** Edit this section as new in-progress content is added or goes live. **
 
-  project/classplan/    Class plan pages — in development, not yet linked
-                        from project pages
+  (nothing at the moment)
 
 --------------------------------------------------------------------------------
 UNUSED / PRIOR-VERSION FILES — KEPT FOR REFERENCE
@@ -152,11 +151,125 @@ The setting there is "Deploy from a branch", with branch main and folder /docs.
 The CNAME file holds the site's web address; do not delete it.
 
 --------------------------------------------------------------------------------
-REMOVING A MODULE PAGE
+ADDING A MODULE
 --------------------------------------------------------------------------------
-The quickest way is to ask Claude: /remove-page (see "Using Claude skills"
-below). It also removes projects. These are the steps it follows for a module.
+A module is one .qmd file. Its folder and "source" value set its type:
 
+  Folder                     source
+  module/module_workshop/    "Workshop Material"
+  module/module_lecture/     "Lecture Material"
+  module/module_tutorial/    "Tutorial Material"
+  module/module_assignment/  "Assignment Material"
+
+  1. Copy a similar module from the same folder. Name the copy after the
+     institution, the author's last name, and a short title, as the existing
+     files are, e.g. ku_Wedel_Guide_to_KS_Data.qmd. No spaces.
+
+  2. Fill in the settings at the top of the file. Spell values exactly as
+     other modules do: the Curriculum page builds its filter menus from them,
+     so a slightly different spelling adds a near-duplicate option.
+       source         One of the four values above.
+       competency     e.g. [Data Engineering, Data Wrangling]. The six core
+                      competencies are Data Engineering, Data Mining, Data
+                      Wrangling, Model Building, Programming Skills, and
+                      Statistical Foundation. Other modules use a few more.
+       tech-lang      e.g. [Python]. Use [none] if there is none.
+       main-format    e.g. [Recording, PDF]
+
+  3. Update the "Material Description" and "Module Materials" sections:
+     - Materials are stored in the KansasData/Module repository on GitHub.
+       Link to the module's folder there.
+     - License: copy the license line from a module that has the same license.
+     - Recording on KU MediaHub: copy the <iframe> block from
+       module/module_tutorial/ku_Wedel_Guide_to_KS_Data.qmd. In it, replace
+       the recording ID (1_fm196nnj) in both places with the new one, which
+       is the last part of the MediaHub link, e.g. .../media/t/1_fm196nnj.
+       Also replace the title.
+
+  4. Render the new file, then curriculum.qmd to add its card to the
+     Curriculum page. Optionally also render module.qmd and the old listing
+     page for its folder, e.g. module/module_tutorial.qmd (there is none for
+     module_assignment).
+
+  5. Check the page and its card on the Curriculum page, then publish (see
+     "Publishing your changes").
+
+With an AI assistant: there is no skill for modules, because they are simple
+to make by hand. An assistant can still do it if you give it the details and
+name a similar module to copy.
+
+--------------------------------------------------------------------------------
+ADDING A PROJECT
+--------------------------------------------------------------------------------
+A Community Data Lab project can have up to four files. They must all use the
+same NAME, with the same capitals. NAME uses words joined by underscores, with
+no spaces, e.g. Rural_Cost_Of_Living_Index.
+
+  project/projects/project_NAME.qmd    Project page (required)
+  project/projects/PD_NAME.pdf         Project description or proposal
+  project/datasets/data_NAME.qmd       Dataset page (optional)
+  project/classplan/class_NAME.qmd     Class plan (optional)
+
+Why the names matter: the Community Data Lab page builds each project's
+Dataset and Class Plan buttons from the project page's file name, and the
+project page links to the other files by name.
+
+Links to a dataset page or class plan that does not exist yet are fine.
+Visitors get the "Coming Soon!" page. Always keep those buttons; if the page
+is added later with the right name, the buttons start working.
+
+  1. Copy the PDF to project/projects/PD_NAME.pdf. Do this before rendering:
+     Quarto copies the PDF to docs/ only if the link to it works.
+
+  2. Project page: copy _admin/templates/project.qmd to
+     project/projects/project_NAME.qmd and replace every @@...@@ marker.
+     - Data category and data type: use the wording from the submission form
+       exactly, because the filter menus list every distinct value.
+         Data category (one only): Medical / Health Sciences;
+           Social Sciences / Humanities;
+           Physical (Natural) Sciences / Engineering;
+           Computer Science / Information Technology; Business / Finance
+         Data type (all that apply, separated by commas): Tabular Data,
+           Text Data, Time Series Data, Geospatial Data
+     - Keywords: one quoted, comma-separated list.
+     - Partner without a website: remove the <a ...> and </a> tags around
+       {{< meta partner >}}, but keep the shortcode itself.
+     - The form's "project goal" is not shown on the page.
+
+  3. Dataset page (optional): copy _admin/templates/data.qmd to
+     project/datasets/data_NAME.qmd and replace the markers. It is set up for
+     "contact KDSC for access". For other cases, copy the buttons from:
+       Links to data:
+         project/datasets/data_Groundwater_Management_Districts_Water_Use.qmd
+       Downloads:
+         project/datasets/data_Boil_Water_Advisories.qmd
+     Put files to download in project/datasets/NAME/. GitHub rejects files
+     over 100 MB.
+
+  4. Class plan (optional): copy project/classplan/class_template.qmd to
+     project/classplan/class_NAME.qmd. Replace TITLE in its two links with
+     NAME. Add a card for each related module, linking to
+     ../../module/FOLDER/FILE.html. The Audience and Estimated Time lines
+     and the "Class Plan Guide" section are optional; delete what you do not
+     use.
+
+  5. Render each new file, then project.qmd to add the project's card to the
+     Community Data Lab page.
+
+  6. Check the new pages and their buttons, then publish (see "Publishing
+     your changes").
+
+To add a dataset page or class plan to an existing project later, use the
+NAME from the project page's file name. The project page does not need to be
+rendered again.
+
+With an AI assistant: the new-project skill does all of these steps (see
+"Using an AI assistant" below). It also reads the PDF and suggests details
+you have not given.
+
+--------------------------------------------------------------------------------
+REMOVING A MODULE OR PROJECT
+--------------------------------------------------------------------------------
 Deleting the .qmd file is not enough. The rendered page stays in docs/, and
 everything in docs/ is published. Other pages and the site search also still
 point to it.
@@ -170,35 +283,31 @@ Otherwise, using module/module_workshop/example.qmd as the example:
   1. Delete the source file and its rendered page:
        module/module_workshop/example.qmd
        docs/module/module_workshop/example.html
-     If the page has its own files, such as images or PDFs, delete those too,
-     in both places. First check that no other page uses them.
+     For a project, do this for each of its files (see "Adding a project").
+     If the page has its own files, such as images, PDFs, or data, delete
+     those too, in both places. First check that no other page uses them.
 
-  2. Render these files, one at a time, to remove the page from the lists:
-       curriculum.qmd
-       module.qmd
-       module/module_workshop.qmd   (or module_lecture.qmd or
-                                    module_tutorial.qmd, matching the folder
-                                    the page was in; there is none for
-                                    module_assignment)
-     The last two are old listing pages. They are not in the navigation bar,
-     but they are still published.
+  2. Render the pages that listed it, one at a time:
+       Module:        curriculum.qmd and module.qmd, plus the old listing
+                      page for its folder, e.g. module/module_workshop.qmd
+                      (there is none for module_assignment)
+       Project:       project.qmd
+       Dataset page:  dataset.qmd
 
   3. Rendering does not remove the page from the site search or the sitemap.
-     Edit these two files by hand. (This is an exception to the rule about
-     never editing files in docs/.) In each, search for "example.html":
-
-       docs/search.json    Delete every entry for the page. There is usually
-                           one for each section of the page. An entry runs
-                           from { to }. Keep one comma between the remaining
-                           entries and no comma after the last one. A mistake
-                           here breaks the site search.
-       docs/sitemap.xml    Delete the page's entry, from <url> to </url>.
+     For each deleted .html page, run this from the top folder of the repo,
+     giving the page's path inside docs/:
+       quarto run _admin/clean_index.ts module/module_workshop/example.html
+     ("quarto" is RStudio's copy; see "Using RStudio's Quarto in VS Code" for
+     its location if the command is not found.)
 
   4. Search the whole repo for "example.html" and "example.qmd" to check that
-     nothing still points to the page.
+     nothing still points to the page. Class plans often link to modules.
 
   5. Commit all the changes, including the deleted files, and push. The page
      stays on the live site until you push.
+
+With an AI assistant: the remove-page skill does all of these steps.
 
 --------------------------------------------------------------------------------
 UNDOING THE MOST RECENT COMMIT
@@ -233,22 +342,29 @@ Do not use "git reset" with a force push to undo something you have already
 pushed. It rewrites the shared history and can erase other people's work.
 
 --------------------------------------------------------------------------------
-USING CLAUDE SKILLS
+USING AN AI ASSISTANT (OPTIONAL)
 --------------------------------------------------------------------------------
-A skill is a set of instructions that Claude follows for one task. This repo
-has two, stored in .claude/skills/. You can use them wherever Claude Code works
-with this repo: the VS Code extension, the terminal, or the Code section of the
-Claude desktop app (Mac and Windows).
+Everything in this guide can be done by hand. An AI coding assistant can do
+the tedious parts for you, if you have one that can read and edit files and
+run commands in your copy of the repo. This is optional; such tools usually
+need a subscription.
 
-  /new-project     Creates the pages for a new Community Data Lab project: the
-                   project page, and optionally its dataset page and class
-                   plan, all named and linked correctly. Also adds a dataset
-                   page or class plan to an existing project.
-  /remove-page     Removes a module page or a project completely, including
-                   listing cards, search entries, and sitemap entries.
+The repo includes two skills: step-by-step instructions written for an AI
+assistant, in .claude/skills/. They follow the same steps as the sections
+above.
 
-To use one, type the slash command in the Claude chat box, followed by whatever
-you already know, then press Enter. For example:
+  new-project   Creates the pages for a new project, or adds a dataset page
+                or class plan to an existing one.
+  remove-page   Removes a module or a project completely.
+
+Both stop for your approval before they create or delete files, and again
+before they render. They never commit or push unless you ask; when they are
+done, they give you the commands.
+
+Claude Code: the skills are built in. Use them from the VS Code extension, the
+terminal, or the Code section of the Claude desktop app. Type the slash
+command in the chat box, followed by whatever you already know, and press
+Enter. Then carry on as an ordinary chat. For example:
 
   /new-project The proposal is project/projects/PD_Example_Project.pdf.
     Title "Example Project", partner Example Agency (https://example.org),
@@ -256,21 +372,31 @@ you already know, then press Enter. For example:
 
   /remove-page module/module_workshop/example.qmd
 
-Then carry on as an ordinary chat. Claude asks about anything it needs, and
-stops for your approval before it creates or deletes files, and again before it
-renders. Details you give are used as given. For anything you leave out, Claude
-suggests a value for you to edit: for example, the data category, data type,
-and keywords for a project. Claude does not commit or push unless you ask;
-when it is done, it gives you the commands.
+Details you give are used as given. For anything you leave out, it suggests a
+value for you to edit. If a skill does not appear when you type /, start a
+new chat. If .claude/skills/ is missing, run git pull.
 
-If a skill does not appear when you type /, start a new chat with Claude. If
-.claude/skills/ is missing, run git pull.
+Other AI assistants: the skills are plain Markdown files (SKILL.md) in the
+open Agent Skills format, so they are not specific to Claude. Some other
+coding assistants can load skills automatically, though they may look for
+them in a different folder. With any assistant, you can ask it directly, e.g.:
+
+  Read .claude/skills/new-project/SKILL.md and follow its steps to add a new
+  project. The proposal is project/projects/PD_Example_Project.pdf.
+
+Whichever tool you use, review its work before you push, as you would your
+own.
 
 --------------------------------------------------------------------------------
 KEY CONFIGURATION AND SUPPORT FILES
 --------------------------------------------------------------------------------
   _quarto.yml           Site-wide settings: navigation, theme, layout
   .quartoignore         Files excluded from rendering (with explanatory comments)
+  _admin/               Templates for new project and dataset pages, and the
+                        script that removes deleted pages from the site search
+                        and sitemap. Quarto does not publish folders whose
+                        names start with "_".
+  .claude/skills/       Skills: instructions for AI assistants
   styles.css            Global CSS overrides
   curriculum_style.css  CSS specific to the Curriculum page
   curriculum_style.ejs  Template for curriculum module listing cards

@@ -11,6 +11,7 @@ The user likes to see and control what happens: stop at each STOP below. Never
 commit or push unless the user asks.
 
 User's input: $ARGUMENTS
+(If this shows `$ARGUMENTS` literally or is empty, use the user's message.)
 
 ## Naming rule
 
@@ -103,7 +104,7 @@ or "Longitudinal Data". Do not copy it.
 
 ### 2. Create the files
 
-**Project page.** Copy `templates/project.qmd` (next to this file) to its path
+**Project page.** Copy `_admin/templates/project.qmd` to its path
 and replace every `@@...@@` marker. The partner name appears through
 `{{< meta partner >}}`, so leave those shortcodes alone.
 - No partner website: remove the `<a>` tag but keep `{{< meta partner >}}`.
@@ -115,7 +116,7 @@ and replace every `@@...@@` marker. The partner name appears through
 in the repo under another name, rename it instead. Do this before rendering:
 Quarto copies the PDF to `docs/` only if the link works at that time.
 
-**Dataset page**, if there is something to say. Copy `templates/data.qmd` and
+**Dataset page**, if there is something to say. Copy `_admin/templates/data.qmd` and
 replace the markers. It is set up for "contact KDSC for access". Otherwise,
 replace the request button and the "About the Data" text:
 - Link: see `project/datasets/data_Groundwater_Management_Districts_Water_Use.qmd`

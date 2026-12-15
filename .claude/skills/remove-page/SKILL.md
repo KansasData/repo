@@ -11,6 +11,7 @@ pages, the site search, and the sitemap still point to the removed page. Never
 commit or push unless the user asks.
 
 Page to remove: $ARGUMENTS
+(If this shows `$ARGUMENTS` literally or is empty, use the user's message.)
 
 ### 1. Find everything
 
@@ -59,9 +60,9 @@ It cleans up everything; skip to step 3.
    - Project page: `project.qmd`
    - Dataset page: `dataset.qmd`
 3. Rendering does not clean the search index or sitemap. For each deleted
-   `.html` page, run the script next to this file, from the repo root, with the
-   page's path inside `docs/`:
-   `quarto run .claude/skills/remove-page/clean_index.ts project/projects/project_NAME.html`
+   `.html` page, run this script from the repo root, with the page's path
+   inside `docs/`:
+   `quarto run _admin/clean_index.ts project/projects/project_NAME.html`
 
 ### 3. Check
 
