@@ -53,12 +53,15 @@ leave out. Work out:
 - NAME: derived from the title, kept short.
 - partner's website: if you cannot confirm it from the user, the PDF, or an
   existing project page, ask. Do not guess a web address.
-- data category: choose from the values already in use, because they fill the
-  filter menus on the Community Data Lab page. List them with
-  `grep -hA1 '^datacategory' project/projects/*.qmd`. A comma separates two
-  values in the filters.
-- data type: the user should supply it. If they do not, suggest one from
-  `grep -h '^datatype' project/projects/*.qmd` and mark it as a guess.
+- data category and data type: use the wording from the CDL submission form
+  (below) exactly. The Community Data Lab filter menus list every distinct value
+  found on any page, so a slightly different spelling adds a near-duplicate
+  option.
+  - data category: exactly one. If the user does not supply it, suggest one.
+  - data type: the user should supply it. If they do not, suggest values and
+    mark them as a guess.
+  - The user's choice wins. If they give a value that is not on the form, use
+    it, but point out the closest form value once.
 - keywords: one quoted, comma-separated string. Some partners supply keywords
   on a submission form; if the user gives them, use them as given. Otherwise
   suggest 3 to 6.
@@ -74,6 +77,29 @@ budgets, or confidentiality notes.
 
 **STOP.** Show the details in a short list, marking which ones you suggested
 so the user can edit or add to them, and list the files you will create. Ask about anything missing. Wait for approval.
+
+#### Values from the CDL submission form
+
+Data category (one only):
+- Medical / Health Sciences
+- Social Sciences / Humanities
+- Physical (Natural) Sciences / Engineering
+- Computer Science / Information Technology
+- Business / Finance
+- Other (ask the user what to show)
+
+Data type (all that apply, joined with ", ", e.g. "Tabular Data, Geospatial Data"):
+- Tabular Data
+- Text Data
+- Time Series Data
+- Geospatial Data
+
+The form also asks for a project goal (Data Understanding & Exploration, Data
+Preparation & Engineering, Model Building, or Dashboard). Project pages do not
+show it, so do not add it to the page.
+
+Some older pages use other wording, such as "Social Science", "Natural Science",
+or "Longitudinal Data". Do not copy it.
 
 ### 2. Create the files
 

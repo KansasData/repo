@@ -153,6 +153,9 @@ The CNAME file holds the site's web address; do not delete it.
 --------------------------------------------------------------------------------
 REMOVING A MODULE PAGE
 --------------------------------------------------------------------------------
+The quickest way is to ask Claude: /remove-page (see "Using Claude skills"
+below). It also removes projects. These are the steps it follows for a module.
+
 Deleting the .qmd file is not enough. The rendered page stays in docs/, and
 everything in docs/ is published. Other pages and the site search also still
 point to it.
@@ -239,8 +242,8 @@ Claude desktop app (Mac and Windows).
                    project page, and optionally its dataset page and class
                    plan, all named and linked correctly. Also adds a dataset
                    page or class plan to an existing project.
-  /remove-module   Removes a module page completely, including its listings,
-                   search entries, and sitemap entry.
+  /remove-page     Removes a module page or a project completely, including
+                   listing cards, search entries, and sitemap entries.
 
 To use one, type the slash command in the Claude chat box, followed by whatever
 you already know, then press Enter. For example:
@@ -249,7 +252,7 @@ you already know, then press Enter. For example:
     Title "Example Project", partner Example Agency (https://example.org),
     year 2026. The data is available on request.
 
-  /remove-module module/module_workshop/example.qmd
+  /remove-page module/module_workshop/example.qmd
 
 Then carry on as an ordinary chat. Claude asks about anything it needs, and
 stops for your approval before it creates or deletes files, and again before it

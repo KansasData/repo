@@ -1,10 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://datarepository.ku.edu/test-item.html</loc>
-    <lastmod>2026-02-06T10:29:52.253Z</lastmod>
-  </url>
-  <url>
     <loc>https://datarepository.ku.edu/project/projects/project_WDC.html</loc>
     <lastmod>2026-02-06T10:29:52.218Z</lastmod>
   </url>
@@ -273,20 +269,8 @@
     <lastmod>2026-03-03T07:44:04.024Z</lastmod>
   </url>
   <url>
-    <loc>https://datarepository.ku.edu/project/data_TradeNTMS.html</loc>
-    <lastmod>2026-03-02T14:00:56.700Z</lastmod>
-  </url>
-  <url>
-    <loc>https://datarepository.ku.edu/project/datasets/data_TradeNTMS.html</loc>
-    <lastmod>2026-03-02T14:10:07.523Z</lastmod>
-  </url>
-  <url>
     <loc>https://datarepository.ku.edu/project/projects/project_Urban_Food_Prod.html</loc>
     <lastmod>2026-12-15T00:07:07.305Z</lastmod>
-  </url>
-  <url>
-    <loc>https://datarepository.ku.edu/project/datasets/data_Urban_Food_prod.html</loc>
-    <lastmod>2026-03-02T14:36:23.431Z</lastmod>
   </url>
   <url>
     <loc>https://datarepository.ku.edu/project/datasets/data_Trade_NTMs.html</loc>
@@ -305,24 +289,12 @@
     <lastmod>2026-08-10T22:55:13.491Z</lastmod>
   </url>
   <url>
-    <loc>https://datarepository.ku.edu/project/projects/DisabilityAndHealthData.html</loc>
-    <lastmod>2026-03-10T08:02:27.904Z</lastmod>
-  </url>
-  <url>
     <loc>https://datarepository.ku.edu/project/projects/project_DisabilityAndHealthData.html</loc>
     <lastmod>2026-12-15T00:52:35.259Z</lastmod>
   </url>
   <url>
-    <loc>https://datarepository.ku.edu/memory/quarto-1.9-meta-shortcode-bug.html</loc>
-    <lastmod>2026-03-23T05:33:10.122Z</lastmod>
-  </url>
-  <url>
     <loc>https://datarepository.ku.edu/module/module_workshop/ku_Wedel_Intro_ArcGIS.html</loc>
     <lastmod>2026-03-17T08:02:03.345Z</lastmod>
-  </url>
-  <url>
-    <loc>https://datarepository.ku.edu/memory/MEMORY.html</loc>
-    <lastmod>2026-03-23T05:33:21.869Z</lastmod>
   </url>
   <url>
     <loc>https://datarepository.ku.edu/project/projects/project_Fraud_Detection.html</loc>
@@ -437,10 +409,6 @@
     <lastmod>2026-05-02T21:25:20.746Z</lastmod>
   </url>
   <url>
-    <loc>https://datarepository.ku.edu/project/classplan/class_DisabilityHealthData.html</loc>
-    <lastmod>2026-05-02T21:19:22.110Z</lastmod>
-  </url>
-  <url>
     <loc>https://datarepository.ku.edu/project/classplan/class_DisabilityAndHealthData.html</loc>
     <lastmod>2026-12-15T00:52:35.259Z</lastmod>
   </url>
@@ -491,10 +459,6 @@
   <url>
     <loc>https://datarepository.ku.edu/project/datasets/data_Lawrence_Planning_Commission.html</loc>
     <lastmod>2026-07-21T11:00:10.224Z</lastmod>
-  </url>
-  <url>
-    <loc>https://datarepository.ku.edu/FederalHomeLoanBank.html</loc>
-    <lastmod>2026-08-10T17:04:07.890Z</lastmod>
   </url>
   <url>
     <loc>https://datarepository.ku.edu/project/projects/project_Rural_Cost_Of_Living_Index.html</loc>
