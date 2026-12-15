@@ -346,6 +346,31 @@ Otherwise, using module/module_workshop/example.qmd as the example:
 With an AI assistant: the remove-page skill does all of these steps.
 
 --------------------------------------------------------------------------------
+CHANGING THE NAVIGATION BAR
+--------------------------------------------------------------------------------
+The navigation bar at the top of every page is set in _quarto.yml (under
+navbar). But each page in docs/ keeps the navigation bar it had when it was
+last rendered. Because we never render the whole site, a change in
+_quarto.yml reaches only the pages rendered after it.
+
+To change where a navigation link points on every page at once:
+
+  1. Change the link's href in _quarto.yml.
+
+  2. If the link points to a new page, render that page first.
+
+  3. Run this from the top folder of the repo, giving the old and new targets
+     as paths inside docs/. Add --dry-run at the end first, to see how many
+     pages would change without changing them:
+       quarto run _admin/update_nav_link.ts curriculum.html curriculum_overview.html
+
+  4. Commit and push. Each page changes by one line.
+
+The script only changes where existing links point. Adding, removing, or
+renaming a navigation item would need every page re-rendered, which is not
+safe for this site (see the top of this guide).
+
+--------------------------------------------------------------------------------
 UNDOING THE MOST RECENT COMMIT
 --------------------------------------------------------------------------------
 This returns the site to the way it was before the most recent commit. It is
@@ -428,10 +453,12 @@ KEY CONFIGURATION AND SUPPORT FILES
 --------------------------------------------------------------------------------
   _quarto.yml           Site-wide settings: navigation, theme, layout
   .quartoignore         Files excluded from rendering (with explanatory comments)
-  _admin/               Templates for new project and dataset pages, and the
-                        script that removes deleted pages from the site search
-                        and sitemap. Quarto does not publish folders whose
-                        names start with "_".
+  _admin/               Templates for new project and dataset pages, and
+                        scripts that update pages already in docs/: one
+                        removes deleted pages from the site search and
+                        sitemap, the other updates navigation bar links.
+                        Quarto does not publish folders whose names start
+                        with "_".
   .claude/skills/       Skills: instructions for AI assistants
   styles.css            Global CSS overrides
   curriculum_style.css  CSS specific to the Curriculum page

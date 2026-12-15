@@ -22,7 +22,7 @@ website:
       - text: "Community Data Lab"
         href: project.qmd
       - text: "Curriculum"
-        href: curriculum.qmd
+        href: curriculum_overview.qmd
       - text: "ARISE Data"
         href: ARISE/arise.qmd
   
