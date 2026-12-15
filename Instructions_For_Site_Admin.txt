@@ -39,8 +39,9 @@ also important. Linux users will already know these tools; for git setup on
 Mac or Windows, see the appendices at the end of this file.
 
 This repository (KansasData/repo) is the only one you need to clone. Module
-materials go in the KansasData/Module repository, but you add them in your
-web browser (see "Adding a module").
+materials go in the KansasData/Module repository, but do not clone it: a local
+copy only takes up space on your drive and has no benefit. Add materials to it
+in your web browser instead (see "Adding a module").
 
 RStudio is the main editor for this site. It is very convenient for creating
 Quarto (.qmd) files and rendering them to HTML for the website, and it has
@@ -163,9 +164,9 @@ A module has two parts:
     KansasData/Module repository on GitHub, which is only for storage
     (https://github.com/KansasData/Module)
 
-Do not clone the Module repository. This repository is the only one you need
-on your computer; add materials to the Module repository in your web browser
-(step 1).
+Do not clone the Module repository. A local copy only takes up space on your
+drive and has no benefit, because nothing on your computer uses it. Add
+materials to it in your web browser instead (step 1).
 
 The module page's folder and "source" value set its type:
 
