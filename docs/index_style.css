@@ -73,13 +73,12 @@ body {
 
 /* Second button (Browse Curriculum) styling */
 .main-container .explore-button:nth-of-type(2) {
-    background-color: white;
-    color: #0051ba;
-    border-color: #0051ba;
+    background-color: #0051ba; /* KU Blue */
+    color: white;
 }
 
 .main-container .explore-button:nth-of-type(2):hover {
-    background-color: #f0f5ff;
+    background-color: #00439a;
 }
 
 /* Third button (Explore ARISE Data) styling */
@@ -230,4 +229,35 @@ body {
     .main-container p {
         font-size: 1rem;
     }
+}
+
+/* Browse Curriculum page (curriculum_overview.qmd) */
+.overview-intro {
+    text-align: center;
+    padding: 2rem 1rem 0.5rem 1rem;
+    max-width: 48rem;
+    margin: 0 auto;
+}
+
+.overview-intro h2 {
+    font-size: 2.25rem;
+    font-weight: 800;
+    color: #1a202c;
+    border: none;
+    margin-bottom: 1rem;
+}
+
+.overview-intro p {
+    font-size: 1.125rem;
+    color: #4a5568;
+}
+
+.curriculum-container i {
+    font-size: 2.5rem;
+    color: #2563eb;
+    margin-bottom: 0.5rem;
+}
+
+.curriculum-container i + h2 {
+    margin-top: 0.25rem;
 }

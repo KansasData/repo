@@ -1,0 +1,36 @@
+---
+pagetitle: "KDSC | Browse Curriculum"
+toc: false
+format:
+  html:
+    css: index_style.css
+---
+
+```{=html}
+<div class="overview-intro">
+    <h2>Browse Curriculum</h2>
+    <p>Our curriculum materials come in two forms: stand-alone modules that you can
+       combine into your own course, and complete courses shared by their instructors.</p>
+</div>
+
+<div class="cards-wrapper">
+    <div class="curriculum-container">
+        <i class="bi bi-grid-3x3-gap"></i>
+        <h2>Modules</h2>
+        <p>A collection of stand-alone teaching materials, including lectures, tutorials,
+           workshops, and assignments. Use them to help build a new course, or to
+           supplement a course you already teach.</p>
+        <a href="./curriculum.qmd">Browse Modules &#8594;</a>
+    </div>
+
+    <div class="curriculum-container">
+        <i class="bi bi-journal-bookmark"></i>
+        <h2>Courses</h2>
+        <p>A collection of whole courses. Some include only a syllabus; others add lecture
+           slides and other materials. Each course links to its materials, which may be
+           hosted here or in a Google Drive folder, a GitHub repository, or the course's
+           own website.</p>
+        <a href="./courses.html">Browse Courses &#8594;</a>
+    </div>
+</div>
+```
